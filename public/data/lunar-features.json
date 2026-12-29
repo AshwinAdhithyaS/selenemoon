@@ -1,0 +1,413 @@
+{
+  "title": "Selected lunar surface features",
+  "coordinateConvention": "IAU East longitude, -180 to +180 degrees; planetocentric latitude, -90 to +90 degrees.",
+  "provenance": "Curated reference catalog; coordinates and diameters are approximate. Consult the IAU Gazetteer/USGS for authoritative nomenclature.",
+  "source": "https://planetarynames.wr.usgs.gov/GIS_Downloads",
+  "features": [
+    {
+      "name": "Tycho",
+      "longitude": -11.36,
+      "latitude": -43.31,
+      "diameterKm": 85,
+      "type": "crater",
+      "description": "Fresh southern highlands crater with prominent ray system; Apollo 17 sampled its ejecta.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Copernicus",
+      "longitude": -20.08,
+      "latitude": 9.62,
+      "diameterKm": 93,
+      "type": "crater",
+      "description": "Young complex crater with terraced walls and an extensive bright ray system.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Aristarchus",
+      "longitude": -47.4,
+      "latitude": 23.7,
+      "diameterKm": 40,
+      "type": "crater",
+      "description": "Exceptionally bright crater adjoining the volcanic plateau and Vallis Schröteri.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Kepler",
+      "longitude": -38,
+      "latitude": 8.1,
+      "diameterKm": 32,
+      "type": "crater",
+      "description": "Bright-rayed crater in Oceanus Procellarum.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Plato",
+      "longitude": -9.3,
+      "latitude": 51.6,
+      "diameterKm": 101,
+      "type": "crater",
+      "description": "Flooded crater north of Mare Imbrium with a notably dark floor.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Clavius",
+      "longitude": -14.7,
+      "latitude": -58.4,
+      "diameterKm": 231,
+      "type": "crater",
+      "description": "Large southern highlands basin hosting a chain of younger craters.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Shackleton",
+      "longitude": 0,
+      "latitude": -89.9,
+      "diameterKm": 21,
+      "type": "crater",
+      "description": "South-polar crater whose interior is largely in permanent shadow.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "South Pole-Aitken Basin",
+      "longitude": 179,
+      "latitude": -53,
+      "diameterKm": 2500,
+      "type": "basin",
+      "description": "Ancient, enormous far-side impact basin exposing deep crustal materials.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Tranquillitatis",
+      "longitude": 23.4,
+      "latitude": 8.5,
+      "diameterKm": 873,
+      "type": "mare",
+      "description": "Basaltic plain and Apollo 11 landing region.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Imbrium",
+      "longitude": -15.6,
+      "latitude": 32.8,
+      "diameterKm": 1146,
+      "type": "mare",
+      "description": "Large impact basin flooded by basalt; bounded by the Apennine arc.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Oceanus Procellarum",
+      "longitude": -57.4,
+      "latitude": 18.4,
+      "diameterKm": 2568,
+      "type": "mare",
+      "description": "Vast near-side basaltic province rather than a single circular mare basin.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Serenitatis",
+      "longitude": 18,
+      "latitude": 28,
+      "diameterKm": 674,
+      "type": "mare",
+      "description": "Basalt-filled basin east of Mare Imbrium.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Crisium",
+      "longitude": 59.1,
+      "latitude": 17,
+      "diameterKm": 555,
+      "type": "mare",
+      "description": "Isolated circular basin near the eastern limb.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Orientale",
+      "longitude": -95,
+      "latitude": -19.4,
+      "diameterKm": 930,
+      "type": "basin",
+      "description": "Multi-ring basin straddling the near-side/far-side boundary.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Fecunditatis",
+      "longitude": 53.7,
+      "latitude": -7.8,
+      "diameterKm": 840,
+      "type": "mare",
+      "description": "Basalt plain east of Mare Tranquillitatis.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Nubium",
+      "longitude": -16.6,
+      "latitude": -21.3,
+      "diameterKm": 715,
+      "type": "mare",
+      "description": "Southern near-side basalt plain crossed by prominent wrinkle ridges.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Humorum",
+      "longitude": -38.6,
+      "latitude": -24.4,
+      "diameterKm": 425,
+      "type": "mare",
+      "description": "Compact circular basalt-filled impact basin.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Nectaris",
+      "longitude": 35,
+      "latitude": -15.2,
+      "diameterKm": 333,
+      "type": "mare",
+      "description": "Small basin with multiple rings and a basalt-covered floor.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Montes Apenninus",
+      "longitude": -3,
+      "latitude": 18.9,
+      "diameterKm": 600,
+      "type": "mountain range",
+      "description": "Lunar mountain arc along the southeastern rim of Mare Imbrium.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mons Huygens",
+      "longitude": -2.9,
+      "latitude": 19.9,
+      "diameterKm": 5.5,
+      "type": "mountain",
+      "description": "One of the highest peaks in the Montes Apenninus.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Vallis Alpes",
+      "longitude": -3.7,
+      "latitude": 49.2,
+      "diameterKm": 166,
+      "type": "valley",
+      "description": "Alpine valley cutting through the mountainous terrain north of Mare Imbrium.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Rima Hadley",
+      "longitude": 3,
+      "latitude": 25,
+      "diameterKm": 80,
+      "type": "rille",
+      "description": "Sinuous rille explored by Apollo 15 near the Apennine front.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Vallis Schröteri",
+      "longitude": -50,
+      "latitude": 26.2,
+      "diameterKm": 160,
+      "type": "valley",
+      "description": "Large sinuous volcanic rille on the Aristarchus Plateau.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Von Kármán",
+      "longitude": 175.9,
+      "latitude": -44.8,
+      "diameterKm": 186,
+      "type": "crater",
+      "description": "Far-side crater in the South Pole-Aitken region; Chang’e 4 landing area.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Reiner Gamma",
+      "longitude": -59,
+      "latitude": 7.5,
+      "diameterKm": 70,
+      "type": "swirl",
+      "description": "Bright lunar swirl associated with localized crustal magnetic anomalies.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Marius Hills",
+      "longitude": -56,
+      "latitude": 14,
+      "diameterKm": 200,
+      "type": "volcanic complex",
+      "description": "Dense field of volcanic domes and cones in Oceanus Procellarum.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Aristoteles",
+      "longitude": 17.4,
+      "latitude": 50.2,
+      "diameterKm": 87,
+      "type": "crater",
+      "description": "Large complex crater on the southern edge of Mare Frigoris.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Eratosthenes",
+      "longitude": -11.3,
+      "latitude": 14.5,
+      "diameterKm": 58,
+      "type": "crater",
+      "description": "Complex crater at the western end of the Apennine mountain arc.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Gassendi",
+      "longitude": -39.9,
+      "latitude": -17.6,
+      "diameterKm": 110,
+      "type": "crater",
+      "description": "Floor-fractured crater on the northern edge of Mare Humorum.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Alphonsus",
+      "longitude": -2.8,
+      "latitude": -13.4,
+      "diameterKm": 119,
+      "type": "crater",
+      "description": "Floor-fractured crater with dark-halo volcanic features.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Ptolemaeus",
+      "longitude": -1.9,
+      "latitude": -9.2,
+      "diameterKm": 153,
+      "type": "crater",
+      "description": "Large flooded crater adjoining Alphonsus and Arzachel.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Arzachel",
+      "longitude": -1.9,
+      "latitude": -18.2,
+      "diameterKm": 96,
+      "type": "crater",
+      "description": "Well-preserved complex crater with a prominent central peak.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Schickard",
+      "longitude": -55,
+      "latitude": -44.4,
+      "diameterKm": 227,
+      "type": "crater",
+      "description": "Large walled plain near the southwestern limb.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Petavius",
+      "longitude": 60.4,
+      "latitude": -25.3,
+      "diameterKm": 177,
+      "type": "crater",
+      "description": "Ancient crater with a prominent floor fracture and central peak.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Langrenus",
+      "longitude": 61.1,
+      "latitude": -8.9,
+      "diameterKm": 132,
+      "type": "crater",
+      "description": "Fresh eastern-limb crater with a bright central peak complex.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Theophilus",
+      "longitude": 26.4,
+      "latitude": -11.4,
+      "diameterKm": 100,
+      "type": "crater",
+      "description": "Complex crater with a high central massif and terraced walls.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Moltke",
+      "longitude": 24.2,
+      "latitude": 0.6,
+      "diameterKm": 6.5,
+      "type": "crater",
+      "description": "Small crater near Apollo 11 and the edge of Mare Tranquillitatis.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Fra Mauro",
+      "longitude": -17,
+      "latitude": -6,
+      "diameterKm": 95,
+      "type": "formation",
+      "description": "Heavily worn formation investigated by Apollo 14.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Taurus-Littrow",
+      "longitude": 30.8,
+      "latitude": 20.2,
+      "diameterKm": 30,
+      "type": "valley",
+      "description": "Apollo 17 landing valley between massifs and dark mantle deposits.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Frigoris",
+      "longitude": 1.4,
+      "latitude": 56,
+      "diameterKm": 1596,
+      "type": "mare",
+      "description": "Long, narrow northern basalt plain bordering rugged highlands.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Insularum",
+      "longitude": -30.6,
+      "latitude": 7.5,
+      "diameterKm": 513,
+      "type": "mare",
+      "description": "Basaltic region between Oceanus Procellarum and Mare Cognitum.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Mare Cognitum",
+      "longitude": -23,
+      "latitude": -10,
+      "diameterKm": 376,
+      "type": "mare",
+      "description": "Small basalt plain visited by Ranger, Surveyor, and Apollo missions.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Grimaldi",
+      "longitude": -68.3,
+      "latitude": -5.2,
+      "diameterKm": 173,
+      "type": "crater",
+      "description": "Dark-floored walled plain close to the western limb.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Wargentin",
+      "longitude": -60.3,
+      "latitude": -49.6,
+      "diameterKm": 84,
+      "type": "crater",
+      "description": "Unusual elevated flooded crater near the southwestern limb.",
+      "coordinateUnits": "degrees"
+    },
+    {
+      "name": "Humboldtianum Basin",
+      "longitude": 81,
+      "latitude": 56,
+      "diameterKm": 650,
+      "type": "basin",
+      "description": "Multi-ring basin near the northeastern limb.",
+      "coordinateUnits": "degrees"
+    }
+  ]
+}

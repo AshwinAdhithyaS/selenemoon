@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-29T08:44:19.947Z",
+  "note": "Downloaded datasets are parsed when supported; curated records, source reachability, and procedural fallbacks are labeled explicitly.",
+  "assets": [
+    {
+      "name": "moon-facts.json",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "retrievedAt": "2026-12-29T08:44:19.947Z",
+      "licenseCredit": "NASA/NSSDC planetary fact sheet; public-domain U.S. government material.",
+      "status": "live-downloaded",
+      "detail": "NASA NSSDC fact sheet parsed live"
+    },
+    {
+      "name": "missions.json",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/planets/moonpage.html",
+      "retrievedAt": "2026-12-29T08:44:19.947Z",
+      "licenseCredit": "NASA/NSSDC mission catalog; agency mission pages linked per record.",
+      "status": "live-downloaded",
+      "detail": "102 source links/descriptions parsed; normalized mission records also include linked agency references."
+    },
+    {
+      "name": "lunar-features.json",
+      "sourceUrl": "https://planetarynames.wr.usgs.gov/GIS_Downloads",
+      "retrievedAt": "2026-12-29T08:44:19.947Z",
+      "licenseCredit": "USGS/IAU Gazetteer of Planetary Nomenclature; curated values require checking against the live Gazetteer.",
+      "status": "verified-cached-fallback",
+      "detail": "Curated iconic-feature selection; not a direct GIS download."
+    },
+    {
+      "name": "moon-albedo.jpg",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg",
+      "retrievedAt": "2026-12-29T08:44:19.947Z",
+      "contentType": "image/jpeg",
+      "bytes": 457942,
+      "licenseCredit": "NASA/GSFC Scientific Visualization Studio; Lunar Reconnaissance Orbiter Camera (LROC) and LOLA data. Public-domain NASA work; retain attribution.",
+      "status": "live-downloaded"
+    },
+    {
+      "name": "moon-elevation.jpg",
+      "sourceUrl": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/ldem_3_8bit.jpg",
+      "retrievedAt": "2026-12-29T08:44:19.947Z",
+      "contentType": "image/jpeg",
+      "bytes": 111552,
+      "licenseCredit": "NASA/GSFC Scientific Visualization Studio; Lunar Reconnaissance Orbiter Camera (LROC) and LOLA data. Public-domain NASA work; retain attribution.",
+      "status": "live-downloaded"
+    }
+  ],
+  "sources": [
+    {
+      "name": "NASA SVS CGI Moon Kit",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/4720/",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "inspected",
+      "detail": "Page documents LROC color and LOLA displacement products; image URLs are confirmed from the page."
+    },
+    {
+      "name": "NSSDC fact sheet",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "live-downloaded",
+      "bytes": 8980,
+      "detail": "Fact table parsed; source page last updated 11 January 2024, DRW."
+    },
+    {
+      "name": "NSSDC mission page",
+      "sourceUrl": "https://nssdc.gsfc.nasa.gov/planetary/planets/moonpage.html",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "live-downloaded",
+      "bytes": 16050,
+      "detail": "102 mission links and descriptions parsed into missions.json."
+    },
+    {
+      "name": "USGS GIS downloads",
+      "sourceUrl": "https://planetarynames.wr.usgs.gov/GIS_Downloads",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "unreachable-or-not-html",
+      "detail": "TypeError: fetch failed"
+    },
+    {
+      "name": "NASA Trek tiles",
+      "sourceUrl": "https://trek.nasa.gov/tiles/",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "unreachable-or-not-html",
+      "detail": "Error: Unexpectedly small payload (608 bytes)"
+    },
+    {
+      "name": "NASA Open Data",
+      "sourceUrl": "https://data.nasa.gov/",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "live-downloaded",
+      "bytes": 43363
+    },
+    {
+      "name": "JPL Horizons API",
+      "sourceUrl": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "client-adapter",
+      "detail": "Runtime requests may be blocked by browser CORS; computed local ephemeris is provided."
+    },
+    {
+      "name": "NASA Open APIs",
+      "sourceUrl": "https://api.nasa.gov/",
+      "checkedAt": "2026-12-29T08:44:19.947Z",
+      "status": "not-required",
+      "detail": "No API key or NASA API dataset is required by this local app."
+    }
+  ]
+}

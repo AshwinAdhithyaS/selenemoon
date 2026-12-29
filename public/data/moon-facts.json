@@ -1,0 +1,168 @@
+{
+  "title": "Moon physical and orbital fact sheet",
+  "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+  "sourceStatus": "NASA NSSDC fact sheet parsed live",
+  "asOf": "2026-12-29",
+  "units": "SI unless otherwise stated",
+  "physical": {
+    "mass": {
+      "value": 7.3459999999999995e+22,
+      "unit": "kg"
+    },
+    "volume": {
+      "value": 21968000000,
+      "unit": "km3"
+    },
+    "equatorialRadius": {
+      "value": 1738.1,
+      "unit": "km"
+    },
+    "polarRadius": {
+      "value": 1736,
+      "unit": "km"
+    },
+    "meanRadius": {
+      "value": 1737.4,
+      "unit": "km"
+    },
+    "flattening": {
+      "value": 0.0012,
+      "unit": "dimensionless"
+    },
+    "meanDensity": {
+      "value": 3344,
+      "unit": "kg/m3"
+    },
+    "surfaceGravity": {
+      "value": 1.62,
+      "unit": "m/s2"
+    },
+    "escapeVelocity": {
+      "value": 2.38,
+      "unit": "km/s"
+    },
+    "gravitationalParameter": {
+      "value": 4900,
+      "unit": "km3/s2"
+    },
+    "topographicRange": {
+      "value": 13,
+      "unit": "km"
+    },
+    "momentOfInertia": {
+      "value": 0.394,
+      "unit": "I/MR2"
+    },
+    "J2": {
+      "value": 0.0002027,
+      "unit": "dimensionless",
+      "note": "NASA NSSDC table value 202.7 × 10⁻⁶."
+    },
+    "geometricAlbedo": {
+      "value": 0.12,
+      "unit": "dimensionless"
+    },
+    "bondAlbedo": {
+      "value": 0.11,
+      "unit": "dimensionless"
+    },
+    "solarIrradiance": {
+      "value": 1361,
+      "unit": "W/m2 at 1 AU"
+    },
+    "blackBodyTemperature": {
+      "value": 270.4,
+      "unit": "K (NASA NSSDC equilibrium estimate)"
+    },
+    "daySurfaceTemperature": {
+      "value": 390,
+      "unit": "K (NASA NSSDC equatorial range maximum)"
+    },
+    "nightSurfaceTemperature": {
+      "value": 95,
+      "unit": "K (NASA NSSDC equatorial range minimum)"
+    }
+  },
+  "orbit": {
+    "semimajorAxis": {
+      "value": 384400,
+      "unit": "km"
+    },
+    "perigee": {
+      "value": 363300,
+      "unit": "km (mean)"
+    },
+    "apogee": {
+      "value": 405500,
+      "unit": "km (mean)"
+    },
+    "siderealPeriod": {
+      "value": 27.3217,
+      "unit": "days"
+    },
+    "synodicPeriod": {
+      "value": 29.53,
+      "unit": "days"
+    },
+    "meanVelocity": {
+      "value": 1.022,
+      "unit": "km/s"
+    },
+    "maximumVelocity": {
+      "value": 1.082,
+      "unit": "km/s (approximate)"
+    },
+    "minimumVelocity": {
+      "value": 0.97,
+      "unit": "km/s (mean minimum)"
+    },
+    "inclinationToEcliptic": {
+      "value": 5.145,
+      "unit": "degrees"
+    },
+    "inclinationToEquator": {
+      "value": 18.28,
+      "unit": "degrees (variable)",
+      "note": "Varies from approximately 18.28° to 28.58° over the nodal precession cycle."
+    },
+    "eccentricity": {
+      "value": 0.0549,
+      "unit": "dimensionless (mean)"
+    },
+    "obliquity": {
+      "value": 6.68,
+      "unit": "degrees to ecliptic"
+    },
+    "nodalPrecession": {
+      "value": 18.6,
+      "unit": "years"
+    },
+    "apsidalPrecession": {
+      "value": 8.85,
+      "unit": "years"
+    },
+    "recessionRate": {
+      "value": 3.8,
+      "unit": "cm/year (long-term average)"
+    }
+  },
+  "exosphere": {
+    "pressure": {
+      "value": 3e-10,
+      "unit": "Pa",
+      "note": "NASA NSSDC estimated nighttime surface pressure; highly variable upper-limit estimate."
+    },
+    "composition": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Hydrogen",
+      "Sodium",
+      "Potassium"
+    ],
+    "note": "Species and abundance vary with location, time, solar activity, and measurement method."
+  },
+  "provenance": "Physical and orbital values parsed from NASA NSSDC Planetary Fact Sheet. Day/night temperatures and nighttime pressure are variable estimates; nodal and apsidal precession are reference values not listed on that fact sheet.",
+  "sourceUpdated": "11 January 2024, DRW",
+  "retrievedAt": "2026-12-29T08:44:19.947Z"
+}
